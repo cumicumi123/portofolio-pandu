@@ -442,35 +442,38 @@ export default function Navbar() {
         </div>
       </div>
 
-      {/* ---------- Navigasi bawah (ponsel & tablet, gaya x.com) ---------- */}
-      <nav
-        aria-label="Navigasi bawah"
+      {/* ---------- Navigasi bawah (ponsel & tablet): pill kaca mengambang ---------- */}
+      <div
         data-cursor-hide
-        className="bottom-nav fixed inset-x-0 bottom-0 z-50 border-t border-white/20 lg:hidden"
+        className="pointer-events-none fixed inset-x-0 bottom-0 z-50 flex justify-center px-3 pb-[calc(env(safe-area-inset-bottom,0px)+12px)] lg:hidden"
       >
-        <ul className="mx-auto flex h-16 max-w-[520px] items-stretch justify-between px-2">
-          {bottomLinks.map((item) => {
-            const Icon = item.icon;
-            const isActive = isHome && active === item.id;
-            return (
-              <li key={item.id} className="flex-1">
-                <a
-                  href={hrefFor(item.id)}
-                  className="bottom-nav-link relative flex h-full items-center justify-center pb-1.5"
-                  data-active={isActive}
-                  aria-current={isActive ? "location" : undefined}
-                >
-                  <span className="bottom-nav-icon">
-                    <Icon width={22} height={22} />
-                  </span>
-                  <span className="sr-only">{item.label}</span>
-                  <span aria-hidden="true" className="bottom-nav-dot" />
-                </a>
-              </li>
-            );
-          })}
-        </ul>
-      </nav>
+        <nav
+          aria-label="Navigasi bawah"
+          className="bottom-nav pointer-events-auto w-full max-w-[440px] rounded-[32px] p-1.5"
+        >
+          <ul className="flex h-[60px] items-stretch justify-between gap-0.5">
+            {bottomLinks.map((item) => {
+              const Icon = item.icon;
+              const isActive = isHome && active === item.id;
+              return (
+                <li key={item.id} className="min-w-0 flex-1">
+                  <a
+                    href={hrefFor(item.id)}
+                    className="bottom-nav-link relative flex h-full items-center justify-center rounded-full"
+                    data-active={isActive}
+                    aria-current={isActive ? "location" : undefined}
+                  >
+                    <span className="bottom-nav-icon">
+                      <Icon width={23} height={23} />
+                    </span>
+                    <span className="sr-only">{item.label}</span>
+                  </a>
+                </li>
+              );
+            })}
+          </ul>
+        </nav>
+      </div>
     </>
   );
 }
