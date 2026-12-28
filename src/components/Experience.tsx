@@ -48,7 +48,7 @@ export default function Experience() {
     <section
       id="pengalaman"
       aria-labelledby="pengalaman-title"
-      className="section border-t border-line"
+      className="section"
     >
       <div className="wrap grid gap-12 lg:grid-cols-12 lg:gap-16">
         <div className="lg:col-span-4">

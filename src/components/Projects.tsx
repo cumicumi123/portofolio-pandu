@@ -72,7 +72,7 @@ export default function Projects() {
     <section
       id="proyek"
       aria-labelledby="proyek-title"
-      className="section border-t border-line"
+      className="section"
     >
       <div className="wrap">
         <div data-parallax="36">

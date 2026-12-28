@@ -3,7 +3,6 @@ import type { ReactNode } from "react";
 import { Bricolage_Grotesque, Instrument_Sans } from "next/font/google";
 import "./globals.css";
 import CustomCursor from "@/components/CustomCursor";
-import SiteBackdrop from "@/components/SiteBackdrop";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { site } from "@/data/site";
@@ -96,7 +95,6 @@ export default function RootLayout({ children }: { children: ReactNode }) {
           Lewati ke konten utama
         </a>
         <CustomCursor />
-        <SiteBackdrop />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd) }}

@@ -1,5 +1,6 @@
 import type { CSSProperties } from "react";
 import { ArrowRight, DownloadIcon } from "./Icons";
+import HeroBackdrop from "./HeroBackdrop";
 import { site } from "@/data/site";
 
 const rise = (i: number) => ({ "--i": i }) as CSSProperties;
@@ -12,13 +13,15 @@ export default function Hero() {
       data-parallax-trigger="hero"
       className="relative isolate flex min-h-[100svh] flex-col overflow-hidden pt-24 md:pt-28"
     >
+      <HeroBackdrop />
+
       <div
         data-parallax="72"
         data-parallax-from="0"
         data-parallax-to="-72"
         data-parallax-start="top top"
         data-parallax-end="bottom top"
-        className="wrap flex flex-1 flex-col justify-center pb-12 md:pb-16"
+        className="wrap relative z-10 flex flex-1 flex-col justify-center pb-12 md:pb-16"
       >
         <p className="hero-rise eyebrow" style={rise(0)}>
           {site.role}

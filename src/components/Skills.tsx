@@ -6,7 +6,7 @@ export default function Skills() {
     <section
       id="keahlian"
       aria-labelledby="keahlian-title"
-      className="section border-t border-line"
+      className="section"
     >
       <div className="wrap">
         <div data-parallax="36">

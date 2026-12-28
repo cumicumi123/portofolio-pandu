@@ -367,7 +367,7 @@ export default function ProjectGallery() {
     <section
       id="dokumentasi"
       aria-labelledby="dokumentasi-title"
-      className="section border-t border-line"
+      className="section"
     >
       <div className="wrap">
         <div className="flex flex-wrap items-end justify-between gap-x-6 gap-y-6">

@@ -11,7 +11,7 @@ export default function Contact() {
     <section
       id="kontak"
       aria-labelledby="kontak-title"
-      className="section overflow-hidden border-t border-line"
+      className="section overflow-hidden"
     >
       <div className="wrap relative">
         <div className="grid gap-12 lg:grid-cols-12 lg:gap-16">

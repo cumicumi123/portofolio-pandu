@@ -11,7 +11,7 @@ const sections = [
 
 export default function Footer() {
   return (
-    <footer className="border-t border-line">
+    <footer>
       <div className="wrap py-12 md:py-16">
         <div className="grid gap-10 md:grid-cols-12">
           <div className="md:col-span-6">
