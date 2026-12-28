@@ -1,0 +1,32 @@
+[
+  {
+    "slug": "ccnp-core-networking",
+    "title": "CCNP: Core Networking",
+    "issuer": "Cisco",
+    "date": "Des 2026",
+    "category": "Jaringan",
+    "description": "Kredensial tingkat profesional dari Cisco Networking Academy: arsitektur jaringan enterprise, switching, routing, keamanan, dan jaringan terprogram, dengan 40+ lab memakai perangkat Cisco, Cisco Modeling Labs, atau Packet Tracer.",
+    "image": "/sertifikat/ccnp-core-networking.png",
+    "credentialUrl": "https://www.credly.com/badges/ce8406d8-6fe4-471d-bc53-76c921c89206/linked_in_profile"
+  },
+  {
+    "slug": "ccna-switching-routing-and-wireless-essentials",
+    "title": "CCNA: Switching, Routing, and Wireless Essentials",
+    "issuer": "Cisco",
+    "date": "Des 2025",
+    "category": "Jaringan",
+    "description": "Dasar switching, routing, dan wireless: konfigurasi LAN kabel dan nirkabel dengan praktik keamanan, protokol redundansi, serta pemecahan masalah, lewat hingga 45 aktivitas praktik dan 21 jam lab.",
+    "image": "/sertifikat/ccna-switching-routing-and-wireless-essentials.png",
+    "credentialUrl": "https://www.credly.com/badges/bc8fcccc-6c07-4a85-9c5e-0dfc7952389f/linked_in_profile"
+  },
+  {
+    "slug": "ccna-introduction-to-networks",
+    "title": "CCNA: Introduction to Networks",
+    "issuer": "Cisco",
+    "date": "Des 2024",
+    "category": "Jaringan",
+    "description": "Dasar jaringan: pengalamatan IP, Ethernet dan protokol data link, serta konfigurasi konektivitas antar-switch, router, dan perangkat akhir, lewat hingga 54 lab dan 14 jam lab.",
+    "image": "/sertifikat/ccna-introduction-to-networks.png",
+    "credentialUrl": "https://www.credly.com/badges/e4133509-0f27-45d5-8f61-13073ab02415/linked_in_profile"
+  }
+]

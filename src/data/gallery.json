@@ -1,0 +1,42 @@
+[
+  {
+    "label": "Sesi latihan Purple Team KABITA",
+    "image": "/proyek/kabita-purple-team/purple-team-loop.jpg",
+    "alt": "Slide Demonstrasi Purple Team Loop: pengujian, deteksi dan analisis alert Snort, mitigasi Nginx Rate Limiting, serta verifikasi ulang."
+  },
+  {
+    "label": "Topologi EIGRP–OSPF",
+    "image": "/proyek/lab-jaringan/eigrp-ospf.png",
+    "alt": "Topologi Cisco Packet Tracer dengan domain EIGRP, OSPF, dan EIGRP."
+  },
+  {
+    "label": "Simulasi rangkaian LED adaptif",
+    "image": "/proyek/kendali-led-fuzzy-mamdani/wokwi-esp32.png",
+    "alt": "Simulasi ESP32, LDR, PIR, RTC DS1307, dan LED PWM di Wokwi."
+  },
+  {
+    "label": "Tim SensorIX dan prototipe MUSH",
+    "image": "/proyek/mush-sensorix/cover-team.jpg",
+    "alt": "Tim SensorIX bersama prototipe MUSH di Institut Pertanian Bogor."
+  },
+  {
+    "label": "Tampilan website GymSense",
+    "image": "/proyek/klasifikasi-level-workout/gymsense-home.png",
+    "alt": "Halaman utama GymSense untuk rekomendasi level workout."
+  },
+  {
+    "label": "Permukaan Fuzzy Mamdani",
+    "image": "/proyek/kendali-led-fuzzy-mamdani/Permukaan_Mamdani.png",
+    "alt": "Permukaan keluaran PWM Fuzzy Mamdani terhadap cahaya dan waktu."
+  },
+  {
+    "label": "Tim PKM-AI IPB University",
+    "image": "/proyek/pkm-ai/team.jpg",
+    "alt": "Tim PKM-AI di IPB University."
+  },
+  {
+    "label": "Purwarupa robot ANTRAC",
+    "image": "/proyek/antrac/prototype.jpg",
+    "alt": "Purwarupa robot ANTRAC untuk deteksi penyakit tanaman cabai."
+  }
+]

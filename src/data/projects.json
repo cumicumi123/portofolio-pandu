@@ -1,0 +1,281 @@
+[
+  {
+    "slug": "kabita-purple-team",
+    "title": "KABITA — Purple Team",
+    "category": "Keamanan Siber",
+    "summary": "Evaluasi keamanan replika backend IoT KABITA lewat hardening, simulasi tiga skenario serangan, dan Purple Team Loop. Saya di Blue Team 1, bagian deteksi.",
+    "problem": "Replika backend IoT KABITA (Nginx, PHP, MySQL) perlu diuji: port dan layanan apa yang terekspos, apakah SSH masih menerima password, dan bagaimana layanan merespons banjir request HTTP.",
+    "role": "Blue Team 1 — bagian deteksi",
+    "roleDetail": "Bertanggung jawab pada bagian deteksi di sisi Blue Team 1 selama PBL KABITA: memantau alert Security Onion/Sguil, memeriksa log server, dan menerapkan kontrol keamanan seperti hardening SSH, UFW, serta Nginx Rate Limiting.",
+    "tech": ["Security Onion", "Snort", "Nginx Rate Limiting", "UFW", "Purple Team"],
+    "status": "Proyek PBL",
+    "result": "Dari 65.535 port TCP, hanya 80 (HTTP) dan 2222 (SSH) yang terbuka; 443 tertutup dan 65.532 port terfilter. SSH hanya menerima autentikasi kunci sehingga Hydra berhenti sebelum menebak password, dan Nginx Rate Limiting membatasi 17 dari 20 request (85%) pada uji ulang sementara akses normal tetap HTTP 200.",
+    "links": [
+      {
+        "label": "Repositori dokumentasi di GitHub",
+        "href": "https://github.com/N1chijouu/TEK1314-2026-Kel5-KelasB"
+      },
+      {
+        "label": "Video demo Purple Team Loop (Google Drive)",
+        "href": "https://drive.google.com/drive/folders/1jxk-mO1I9pwIkJj2yfqacR0iLwuG8atj?usp=sharing"
+      },
+      {
+        "label": "Slide presentasi final (PDF)",
+        "href": "/proyek/kabita-purple-team/slides.pdf"
+      }
+    ],
+    "image": "/proyek/kabita-purple-team/cover-availability.jpg",
+    "imageAlt": "Slide Availability — HTTP Request Flood: dari 20 request, 3 berhasil (HTTP 200) dan 17 dibatasi (HTTP 429), atau 85% request dibatasi setelah Nginx Rate Limiting.",
+    "media": [
+      {
+        "label": "Reconnaissance — pemindaian port Nmap",
+        "image": "/proyek/kabita-purple-team/reconnaissance.jpg",
+        "alt": "Slide Reconnaissance — Pemindaian Port: 2 port terbuka (80 dan 2222) dari 65.535 port TCP, 1 port tertutup, 65.532 port tersaring, dan deteksi ET SCAN di Security Onion."
+      },
+      {
+        "label": "Hasil hardening server",
+        "image": "/proyek/kabita-purple-team/hardening.jpg",
+        "alt": "Slide Hasil Hardening: kategori A akses server (SSH port 2222, login hanya dengan key), B layanan jaringan (firewall membatasi akses), dan C aplikasi web (Nginx Rate Limiting 2 request/detik)."
+      }
+    ]
+  },
+  {
+    "slug": "mush-sensorix",
+    "title": "MUSH — Sistem IoT-Robotik Silase Sayur Hidroponik",
+    "category": "IoT",
+    "summary": "Sistem IoT dan robotik Tim SensorIX untuk mengolah sayur hidroponik off-grade menjadi silase, sekaligus memantau fermentasi secara nirkabel bersama mitra Pagi Farm.",
+    "problem": "Sayuran hidroponik off-grade berpotensi menjadi limbah dan cepat membusuk. Pembuatan silase konvensional membutuhkan pencacahan, pencampuran, pemadatan, serta pemantauan suhu dan kelembapan yang masih manual.",
+    "role": "Tim SensorIX",
+    "roleDetail": "Berkolaborasi dalam Tim SensorIX untuk pengembangan sistem IoT-robotik MUSH, mencakup pengolahan data dan pemantauan fermentasi melalui dasbor web bersama integrasi perangkat keras, sensor, dan alur robotik.",
+    "tech": ["IoT", "Robotika", "ESP32", "RF433", "Sensor", "Machine Learning", "React"],
+    "status": "Proyek Sistem IoT",
+    "result": "MUSH mengintegrasikan empat tahap robotik (cacah, lapisi dan semprot, padatkan, timbang dan segel) dengan pemantauan tujuh titik sensor. Data fermentasi dikirim nirkabel dari drum ke gateway ESP32 dan dasbor untuk memantau suhu target 40–45 °C, kelembapan 55–70%, serta fermentasi 7–14 hari. Proyek diuji bersama Pagi Farm dan dipublikasikan oleh Bogor-Kita pada 7 Desember 2026.",
+    "links": [
+      {
+        "label": "Website MUSH — SensorIX",
+        "href": "https://sensorix.tech/"
+      },
+      {
+        "label": "Video demo animasi alat (Google Drive)",
+        "href": "https://drive.google.com/drive/folders/1bkL4zjXN74qXX7mO7DGtICJEh7BkhzSe"
+      },
+      {
+        "label": "Presentasi proyek (Canva)",
+        "href": "https://canva.link/t9ypzr0ptv823df"
+      },
+      {
+        "label": "Liputan Bogor-Kita",
+        "href": "https://bogor-kita.com/mahasiswa-ipb-kembangkan-mush-sistem-iot-robotik-untuk-olah-sayur-afkir-menjadi-pakan-fermentasi/"
+      }
+    ],
+    "image": "/proyek/mush-sensorix/team-full.jpeg",
+    "imageAlt": "Foto lengkap Tim SensorIX bersama prototipe MUSH di Institut Pertanian Bogor.",
+    "imageFit": "contain",
+    "detailImage": "/proyek/mush-sensorix/team-group.jpg",
+    "detailImageAlt": "Tim SensorIX bersama prototipe MUSH di Institut Pertanian Bogor.",
+    "media": [
+      {
+        "label": "Tim SensorIX dan prototipe MUSH",
+        "image": "/proyek/mush-sensorix/team-group.jpg",
+        "alt": "Tim SensorIX bersama prototipe MUSH di Institut Pertanian Bogor.",
+        "fit": "contain"
+      },
+      {
+        "label": "Desain CAD prototipe MUSH",
+        "image": "/proyek/mush-sensorix/cad-design.jpeg",
+        "alt": "Desain CAD prototipe MUSH yang menunjukkan rangka, unit pencacah, hopper, dan drum fermentasi."
+      }
+    ]
+  },
+  {
+    "slug": "kendali-led-fuzzy-mamdani",
+    "title": "Kendali Kecerahan LED Adaptif",
+    "category": "IoT",
+    "summary": "Sistem ESP32 untuk mengatur PWM LED berdasarkan intensitas cahaya, waktu, dan deteksi gerak memakai Fuzzy Mamdani. Kontribusi saya: pemodelan MATLAB dan simulasi rangkaian Wokwi.",
+    "problem": "Kecerahan lampu perlu beradaptasi terhadap cahaya sekitar, jam operasional, dan keberadaan gerak, bukan memakai nilai PWM tetap.",
+    "role": "MATLAB dan Wokwi",
+    "roleDetail": "Mengerjakan pemodelan serta visualisasi Fuzzy Mamdani di MATLAB, termasuk fungsi keanggotaan cahaya, waktu, gerak, dan kecerahan LED/PWM. Membuat dan menguji simulasi rangkaian ESP32 pada Wokwi dengan sensor LDR, PIR, RTC DS1307, dan LED PWM.",
+    "tech": ["ESP32", "MATLAB", "Fuzzy Mamdani", "PWM", "Wokwi", "LDR", "PIR", "RTC DS1307"],
+    "status": "Proyek Sistem Tertanam",
+    "result": "Sistem fuzzy memakai tiga masukan: cahaya 0–1000 lux, waktu 0–24 jam, dan status PIR. Keluaran PWM terbagi menjadi Mati, Redup, Sedang, dan Terang Penuh. Pada uji cahaya 50 lux dengan gerak terdeteksi, PWM meningkat dari sekitar 33% pada jam istirahat menjadi sekitar 92% pada jam aktif, lalu kembali sekitar 33% pada malam hari.",
+    "links": [
+      {
+        "label": "Jurnal kelompok — Batrisya Edu",
+        "href": "https://batrisyaedu.com/journal/index.php/batrisya"
+      },
+      {
+        "label": "Simulasi rangkaian ESP32 di Wokwi",
+        "href": "https://wokwi.com/projects/476861607276731393"
+      }
+    ],
+    "image": "/proyek/kendali-led-fuzzy-mamdani/wokwi-esp32.png",
+    "imageAlt": "Simulasi Wokwi rangkaian ESP32, LDR, PIR, RTC DS1307, dan LED PWM.",
+    "media": [
+      {
+        "label": "Simulasi rangkaian ESP32 di Wokwi",
+        "image": "/proyek/kendali-led-fuzzy-mamdani/wokwi-esp32.png",
+        "alt": "Simulasi Wokwi rangkaian ESP32 dengan LDR, PIR, RTC DS1307, resistor, dan LED PWM.",
+        "fit": "contain"
+      },
+      {
+        "label": "Fungsi keanggotaan cahaya (Lux)",
+        "image": "/proyek/kendali-led-fuzzy-mamdani/MF_Cahaya(Lux).png",
+        "alt": "Grafik fungsi keanggotaan Fuzzy Mamdani untuk cahaya: Gelap, Redup, dan Terang.",
+        "fit": "contain"
+      },
+      {
+        "label": "Fungsi keanggotaan waktu (Jam)",
+        "image": "/proyek/kendali-led-fuzzy-mamdani/MF_Waktu(Jam).png",
+        "alt": "Grafik fungsi keanggotaan Fuzzy Mamdani untuk waktu: Istirahat Pagi, Aktif, dan Istirahat Malam.",
+        "fit": "contain"
+      },
+      {
+        "label": "Fungsi keanggotaan gerak (PIR)",
+        "image": "/proyek/kendali-led-fuzzy-mamdani/MF_Gerak(PIR).png",
+        "alt": "Grafik fungsi keanggotaan Fuzzy Mamdani untuk sensor PIR: Tidak Ada Gerak dan Ada Gerak.",
+        "fit": "contain"
+      },
+      {
+        "label": "Fungsi keanggotaan kecerahan lampu (PWM)",
+        "image": "/proyek/kendali-led-fuzzy-mamdani/mf-kecerahan-pwm.png",
+        "alt": "Grafik fungsi keanggotaan keluaran PWM: Mati, Redup, Sedang, dan Terang Penuh.",
+        "fit": "contain"
+      },
+      {
+        "label": "Permukaan keluaran Fuzzy Mamdani",
+        "image": "/proyek/kendali-led-fuzzy-mamdani/Permukaan_Mamdani.png",
+        "alt": "Grafik permukaan keluaran PWM Fuzzy Mamdani terhadap cahaya dan waktu saat gerak terdeteksi.",
+        "fit": "contain"
+      },
+      {
+        "label": "Respons PWM terhadap waktu",
+        "image": "/proyek/kendali-led-fuzzy-mamdani/PWMTerhadapWaktu.png",
+        "alt": "Grafik PWM terhadap waktu pada cahaya 50 lux dengan gerak terdeteksi.",
+        "fit": "contain"
+      }
+    ]
+  },
+  {
+    "slug": "klasifikasi-level-workout",
+    "title": "GymSense — Rekomendasi Level Workout",
+    "category": "Machine Learning",
+    "summary": "Aplikasi web GymSense untuk memprediksi level workout dan menyusun rekomendasi latihan berdasarkan profil pengguna, tujuan, serta riwayat aktivitas.",
+    "problem": "Pemula sulit menentukan level, intensitas, dan frekuensi latihan yang sesuai. Rekomendasi perlu menyesuaikan profil pengguna, bukan memakai program generik.",
+    "role": "Pengembang aplikasi dan integrasi machine learning",
+    "roleDetail": "Mengembangkan aplikasi web GymSense bersama kelompok: alur rekomendasi level workout, integrasi layanan inferensi Python dengan Laravel melalui HTTP, serta penyajian hasil rekomendasi dan program latihan.",
+    "tech": ["Laravel", "PHP", "Python", "scikit-learn", "Random Forest", "MySQL", "Vite"],
+    "status": "Proyek Mata Kuliah Machine Learning",
+    "result": "Model Random Forest terpilih dari perbandingan Random Forest, Logistic Regression, dan SVM berdasarkan F1 macro. Evaluasi terakhir pada dataset Gym Members Exercise Tracking (973 baris) mencatat accuracy 0,9128 dan F1 macro 0,9274. Website menerima lima input utama: usia, berat, tinggi, pengalaman bulan, dan tujuan latihan; kemudian menampilkan level Beginner, Intermediate, atau Advanced beserta program yang sesuai.",
+    "links": [
+      {
+        "label": "Repositori GitHub",
+        "href": "https://github.com/cumicumi123/gym-web"
+      },
+      {
+        "label": "Presentasi proyek (Canva)",
+        "href": "https://canva.link/q772o145is05p4u"
+      },
+      {
+        "label": "Presentasi proyek (PDF)",
+        "href": "/proyek/klasifikasi-level-workout/presentasi.pdf"
+      }
+    ],
+    "image": "/proyek/klasifikasi-level-workout/gymsense-home.png",
+    "imageAlt": "Halaman utama GymSense dengan form rekomendasi level workout dan contoh hasil klasifikasi.",
+    "media": [
+      {
+        "label": "Tampilan halaman utama GymSense",
+        "image": "/proyek/klasifikasi-level-workout/gymsense-home.png",
+        "alt": "Halaman utama GymSense dengan form rekomendasi level workout dan contoh hasil klasifikasi.",
+        "fit": "contain"
+      },
+      {
+        "label": "Ringkasan data latihan",
+        "image": "/proyek/klasifikasi-level-workout/eda_overview.png",
+        "alt": "Ringkasan exploratory data analysis dataset Gym Members Exercise Tracking.",
+        "fit": "contain"
+      },
+      {
+        "label": "Confusion matrix Random Forest",
+        "image": "/proyek/klasifikasi-level-workout/confusion_random_forest.png",
+        "alt": "Confusion matrix evaluasi model Random Forest untuk klasifikasi level workout.",
+        "fit": "contain"
+      }
+    ]
+  },
+  {
+    "slug": "lab-jaringan",
+    "title": "Lab Routing: RIP v2–OSPF dan EIGRP–OSPF",
+    "category": "Jaringan",
+    "summary": "Dua praktikum Cisco Packet Tracer untuk membangun konektivitas antar-domain routing dinamis: RIP v2–OSPF dan EIGRP–OSPF.",
+    "problem": "Setiap domain menggunakan protokol routing dinamis berbeda. Rute antar-domain perlu didistribusikan agar semua PC pada topologi dapat saling berkomunikasi.",
+    "role": "Perancang topologi dan konfigurator routing",
+    "roleDetail": "Merancang topologi multi-router di Cisco Packet Tracer, mengonfigurasi RIP v2, EIGRP, dan OSPF pada domain terkait, melakukan redistribusi rute di router penghubung, lalu menguji konektivitas antar-PC dengan ICMP.",
+    "tech": ["Cisco Packet Tracer", "RIP v2", "EIGRP", "OSPF", "Route Redistribution", "ICMP"],
+    "status": "Praktikum Jaringan Lanjutan",
+    "result": "Dua topologi berhasil dibuat dan diuji: RIP v2–OSPF serta EIGRP–OSPF. Pada topologi RIP v2–OSPF, pengujian ICMP antar-PC terlihat pada Simulation Event List. Topologi EIGRP–OSPF memisahkan tiga domain routing (EIGRP, OSPF, EIGRP) untuk memvalidasi pertukaran rute lintas-domain.",
+    "links": [],
+    "image": "/proyek/lab-jaringan/rip-ospf.png",
+    "imageAlt": "Topologi Cisco Packet Tracer routing RIP v2 dan OSPF dengan pengujian ICMP antar-PC.",
+    "media": [
+      {
+        "label": "Topologi RIP v2–OSPF dan pengujian ICMP",
+        "image": "/proyek/lab-jaringan/rip-ospf.png",
+        "alt": "Topologi Cisco Packet Tracer routing RIP v2 dan OSPF dengan pengujian ICMP antar-PC.",
+        "fit": "contain"
+      },
+      {
+        "label": "Topologi EIGRP–OSPF",
+        "image": "/proyek/lab-jaringan/eigrp-ospf.png",
+        "alt": "Topologi Cisco Packet Tracer dengan domain EIGRP, OSPF, dan EIGRP untuk routing lintas-domain.",
+        "fit": "contain"
+      }
+    ]
+  },
+  {
+    "slug": "pkm-ai-gamifikasi-cerita-rakyat",
+    "title": "PKM-AI — Gamifikasi Cerita Rakyat",
+    "category": "Desain Visual",
+    "summary": "Kontribusi visual untuk PKM Artikel Ilmiah tentang media pembelajaran karakter berbasis gamifikasi cerita rakyat dalam pendidikan inklusif.",
+    "problem": "Riset perlu diterjemahkan menjadi purwarupa visual, gambar, dan tabel yang jelas agar konsep gamifikasi cerita rakyat mudah dipahami dan dikomunikasikan.",
+    "role": "Penanggung Jawab Visual",
+    "roleDetail": "Menjadi penanggung jawab visual: mendesain purwarupa sistem gamifikasi interaktif serta mengolah data riset menjadi gambar dan tabel untuk artikel ilmiah.",
+    "tech": ["Desain Visual", "Purwarupa Interaktif", "Visualisasi Data", "PKM-AI"],
+    "status": "PKM Artikel Ilmiah · Mar–Apr 2026",
+    "result": "Tim lolos seleksi tingkat universitas pada PKM-AI 2026 dengan judul “Evaluasi Inovasi Media Pembelajaran Karakter Berbasis Gamifikasi Cerita Rakyat untuk Mitigasi Degradasi Etika Digital dalam Pendidikan Inklusif”.",
+    "links": [],
+    "image": "/proyek/pkm-ai/team.jpg",
+    "imageAlt": "Tim PKM-AI di IPB University.",
+    "media": [
+      {
+        "label": "Tim PKM-AI di IPB University",
+        "image": "/proyek/pkm-ai/team.jpg",
+        "alt": "Tim PKM-AI di IPB University.",
+        "fit": "contain"
+      }
+    ]
+  },
+  {
+    "slug": "antrac-robot-deteksi-penyakit-cabai",
+    "title": "ANTRAC — Robot Deteksi Penyakit Cabai",
+    "category": "IoT",
+    "summary": "Proyek akademik mobil pendeteksi penyakit tanaman cabai bersama Dr. Ridwan Siskandar, S.Si., M.Si.",
+    "problem": "Purwarupa robot membutuhkan perakitan mekanik yang rapi, casing yang selesai dengan baik, dan pemeriksaan kualitas sebelum digunakan sebagai perangkat deteksi penyakit tanaman cabai.",
+    "role": "Staff Quality Control & Finishing",
+    "roleDetail": "Menginspeksi perakitan divisi mekanik, mengoordinasikan perbaikan teknis, serta mengerjakan pendempulan dan pengecatan casing alat.",
+    "tech": ["Quality Control", "Finishing", "Mekanik", "Robotika", "IoT"],
+    "status": "Proyek Akademik · Jan–Jun 2026",
+    "result": "Purwarupa mobil pendeteksi penyakit tanaman cabai selesai melalui inspeksi perakitan mekanik, perbaikan teknis, dan finishing casing.",
+    "links": [],
+    "image": "/proyek/antrac/prototype.jpg",
+    "imageAlt": "Purwarupa robot ANTRAC untuk deteksi penyakit tanaman cabai.",
+    "media": [
+      {
+        "label": "Purwarupa robot ANTRAC",
+        "image": "/proyek/antrac/prototype.jpg",
+        "alt": "Purwarupa robot ANTRAC untuk deteksi penyakit tanaman cabai.",
+        "fit": "contain"
+      }
+    ]
+  }
+]
